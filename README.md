@@ -27,12 +27,6 @@ java -jar auto-porter-1.4.0-beta.jar
 
 ---
 
-## Video Tutorial
-
-Watch the showcase and porting walkthrough: [Auto-Porter demo on YouTube](https://www.youtube.com/watch?v=bEKUnVigAlw)
-
----
-
 ## Quick Start (30 seconds)
 > **Note:** Use the extracted mod source/project folder containing `build.gradle`, `gradle.properties`, and `src/` — not the compiled release `.jar`.
 
